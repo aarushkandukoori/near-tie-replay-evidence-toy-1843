@@ -1,0 +1,13 @@
+{
+  "benign_token_mm_rate": 0.003397,
+  "null_kl_split": 0.0003602,
+  "sa_d0.01_bits": 0.6002,
+  "sa_d0.01_resp_split": 609.3,
+  "sa_d0.01_resp_count": 608.5,
+  "sa_d0.1_bits": 5.883,
+  "sa_d0.1_resp_split": 1.0,
+  "sa_d0.1_resp_count": 1.447,
+  "sb_t0.1_bits": 8.269,
+  "sb_t0.1_resp_split": 1.0,
+  "sb_t0.1_resp_count": 1.0
+}
